@@ -48,6 +48,7 @@ Keep quotation marks, colons, and indentation as they are. Those marks are part 
 | Homepage biography | `_pages/about.md` |
 | Research page | `_pages/research.md` |
 | Teaching overview | `_pages/teaching.md` |
+| Presentations page | `_pages/presentations.md` |
 | CV page text and download link | `_pages/cv.md` |
 | Contact page | `_pages/contact.md` |
 | Publications page note | `_pages/publications.html` |
@@ -90,11 +91,11 @@ If the email or ORCID changes, also update `_pages/contact.md`, `_pages/cv.md`, 
    - Change the date line, currently `April 2025`.
    - Change the download link so the filename matches the new PDF.
    - Update the education, honors, and other CV text on that page.
-5. Edit `_data/navigation.yml` and change the CV menu URL to the new filename:
+5. The CV menu opens `_pages/cv.md`. Keep that page’s download link pointed at the new PDF filename. The menu entry itself stays:
 
 ```yaml
   - title: "CV"
-    url: /files/cv-huang-2026-12.pdf
+    url: /cv/
 ```
 
 6. If you no longer need the old PDF, open it in `files/`, click the trash icon, and commit the deletion.
@@ -158,7 +159,7 @@ location: "City, State or Country"
 Presented at the conference or workshop, City, Month Year.
 ```
 
-The CV page and the talks page both read this folder.
+The Presentations page visitors see from the menu is `_pages/presentations.md`. After adding a talk file, also add the talk to that page.
 
 ## Add a course
 

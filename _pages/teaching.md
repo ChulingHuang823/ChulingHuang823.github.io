@@ -2,6 +2,7 @@
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+paper_style: no-header-links
 ---
 
 ## Cornell University

@@ -1,5 +1,5 @@
 # Header navigation follows the AcademicPages setup used by the reference site.
-# About is the homepage. CV opens the April 2025 PDF.
+# About is the homepage. CV opens the HTML CV page, which links to the April 2025 PDF.
 # A Data page is omitted because the April 2025 CV does not list a public dataset.
 
 main:
@@ -9,5 +9,8 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Presentations"
+    url: /presentations/
+
   - title: "CV"
-    url: /files/cv-huang-april-2025.pdf
+    url: /cv/
