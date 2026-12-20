@@ -1,7 +1,8 @@
 ---
 permalink: /non-menu-page/
 title: "Page not in menu"
-author_profile: true
+published: false
+author_profile: false
 redirect_from: 
   - "/nmp/"
   - "/nmp.html"

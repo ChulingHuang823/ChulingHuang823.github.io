@@ -1,0 +1,7 @@
+/* Keep the seated portrait readable inside the AcademicPages circular avatar. */
+.author__avatar img {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center 12%;
+}
