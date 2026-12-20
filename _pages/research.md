@@ -2,6 +2,7 @@
 title: "Research"
 permalink: /research/
 author_profile: true
+paper_style: paper-style--rules-small
 ---
 
 ## Ongoing Work

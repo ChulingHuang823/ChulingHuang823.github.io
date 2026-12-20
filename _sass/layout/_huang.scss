@@ -5,3 +5,97 @@
   object-fit: cover;
   object-position: center 12%;
 }
+
+.sidebar .author__name,
+.sidebar .author__bio,
+.sidebar p,
+.sidebar li {
+  font-family: $serif;
+}
+
+/* Paper entries on the Research page */
+.page__content {
+  h3 {
+    margin-top: 1.55em;
+    margin-bottom: 0.35em;
+    font-size: 1.18em;
+    line-height: 1.28;
+  }
+
+  h2 + h3 {
+    margin-top: 1.05em;
+  }
+
+  h3 + p {
+    margin-bottom: 0.45em;
+    line-height: 1.45;
+  }
+
+  details {
+    margin: 0.1em 0 0.15em;
+  }
+
+  details summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  details > p,
+  details > :not(summary) {
+    margin-top: 0.45em;
+    margin-bottom: 0;
+  }
+}
+
+/* Variation A: hairline rules between papers */
+.paper-style--rules h3:not(:first-child),
+.page__content.paper-style--rules h2 ~ h3 {
+  padding-top: 1.15em;
+  border-top: 1px solid var(--global-border-color);
+}
+
+.page__content.paper-style--rules h2 + h3 {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Variation B: smaller, quieter abstracts */
+.paper-style--small-abstract,
+.page__content.paper-style--small-abstract {
+  details {
+    font-size: 0.96em;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+  }
+
+  details summary {
+    color: var(--global-text-color);
+    font-size: 1em;
+  }
+}
+
+/* Variation C: rules plus smaller abstracts */
+.paper-style--rules-small h3:not(:first-child),
+.page__content.paper-style--rules-small h2 ~ h3 {
+  padding-top: 1.15em;
+  border-top: 1px solid var(--global-border-color);
+}
+
+.page__content.paper-style--rules-small h2 + h3 {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.paper-style--rules-small,
+.page__content.paper-style--rules-small {
+  details {
+    font-size: 0.96em;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+  }
+
+  details summary {
+    color: var(--global-text-color);
+    font-size: 1em;
+  }
+}
